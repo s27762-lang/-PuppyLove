@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Karty swipe -->
+    <dimen name="card_corner_radius">20dp</dimen>
+    <dimen name="card_elevation">8dp</dimen>
+    <dimen name="card_margin_horizontal">20dp</dimen>
+    <dimen name="card_margin_vertical">16dp</dimen>
+
+    <!-- Buttony akcji (LIKE / NOPE) -->
+    <dimen name="action_button_size">64dp</dimen>
+    <dimen name="action_button_small_size">48dp</dimen>
+    <dimen name="action_button_margin">20dp</dimen>
+
+    <!-- Profil użytkownika -->
+    <dimen name="profile_pet_photo_height">320dp</dimen>
+    <dimen name="profile_photo_corner_radius">16dp</dimen>
+    <dimen name="profile_section_spacing">20dp</dimen>
+    <dimen name="profile_padding_horizontal">20dp</dimen>
+
+    <!-- Tekst -->
+    <dimen name="text_card_pet_name">26sp</dimen>
+    <dimen name="text_card_breed">15sp</dimen>
+    <dimen name="text_card_owner">13sp</dimen>
+    <dimen name="text_section_header">11sp</dimen>
+
+    <!-- Elementy UI -->
+    <dimen name="stamp_text_size">28sp</dimen>
+    <dimen name="bottom_nav_height">60dp</dimen>
+    <dimen name="interest_tag_text_size">13sp</dimen>
+
+    <!-- Spacing ogólny -->
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+</resources>

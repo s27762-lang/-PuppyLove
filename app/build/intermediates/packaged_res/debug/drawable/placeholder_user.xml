@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    PLACEHOLDER DLA ZDJĘCIA UŻYTKOWNIKA
+    Zastąp przez umieszczenie pliku my_photo.jpg w drawable/
+    lub wpisanie URL w AppConfig.MY_PHOTO_URL
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#FDE8EF" />
+        </shape>
+    </item>
+    <item
+        android:width="40dp"
+        android:height="40dp"
+        android:gravity="center">
+        <shape android:shape="oval">
+            <solid android:color="#D4567A" />
+        </shape>
+    </item>
+</layer-list>

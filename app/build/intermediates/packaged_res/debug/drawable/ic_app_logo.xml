@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    LOGO APLIKACJI: Łapka z sercem
+    ══════════════════════════════════════════════════════════
+    Aby użyć własnego logo:
+    1. Zastąp ten plik swoim plikiem SVG/XML
+    2. LUB załaduj URL z ImageAssets.LOGO_URL przez Glide
+       w Activity/Fragment startowym
+    ══════════════════════════════════════════════════════════
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Tło koła -->
+    <path
+        android:fillColor="#FDE8EF"
+        android:pathData="M24,4 m-20,0 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0 Z" />
+
+    <!-- Serce (główny symbol) -->
+    <path
+        android:fillColor="#D4567A"
+        android:pathData="M24,36 C16,29 10,24 10,18 C10,14 13,11 17,11 C19.5,11 22,12.5 24,15 C26,12.5 28.5,11 31,11 C35,11 38,14 38,18 C38,24 32,29 24,36 Z" />
+
+    <!-- Łapka (mała biała) na sercu -->
+    <!-- Górny lewy palec -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,18 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0 Z" />
+    <!-- Górny środkowy palec -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M21,16 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0 Z" />
+    <!-- Górny prawy palec -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,16 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0 Z" />
+    <!-- Górny prawy palec 2 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M27,18 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0 Z" />
+    <!-- Główna opuszka -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22.5,21 C21,21 20,22 20,23.5 C20,25 21,26 22.5,26 L25.5,26 C27,26 28,25 28,23.5 C28,22 27,21 25.5,21 Z" />
+
+</vector>

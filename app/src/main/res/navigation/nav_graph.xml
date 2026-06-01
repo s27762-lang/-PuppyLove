@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/discoverFragment">
+
+    <fragment
+        android:id="@+id/discoverFragment"
+        android:name="com.puppylove.app.ui.discover.DiscoverFragment"
+        android:label="@string/nav_discover"
+        tools:layout="@layout/fragment_discover">
+
+        <!-- Akcja przejścia do ekranu Match -->
+        <action
+            android:id="@+id/action_discover_to_match"
+            app:destination="@id/matchDetailFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/slide_out_down" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/matchesFragment"
+        android:name="com.puppylove.app.ui.matches.MatchesFragment"
+        android:label="@string/nav_matches"
+        tools:layout="@layout/fragment_matches" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.puppylove.app.ui.profile.ProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <!-- Ekran odkrycia właściciela po matchu -->
+    <fragment
+        android:id="@+id/matchDetailFragment"
+        android:name="com.puppylove.app.ui.matches.MatchDetailFragment"
+        android:label="To jest Match!"
+        tools:layout="@layout/fragment_match_detail">
+        <argument
+            android:name="profileId"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

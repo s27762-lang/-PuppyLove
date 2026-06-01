@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    KARTA SWIPE – pokazuje ZDJĘCIE PUPILA (Pet-First Identity)
+    Dane właściciela widoczne dopiero na dole karty w formie skróconej.
+    Po wzajemnym polubieniu (match) właściciel jest odkrywany.
+-->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardCornerRadius="@dimen/card_corner_radius"
+    app:cardElevation="@dimen/card_elevation"
+    app:cardBackgroundColor="@color/colorCardBackground">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- ══════════════════════════════════════════════════════════ -->
+        <!--  ZDJĘCIE PUPILA                                            -->
+        <!--  Źródło: drawable (pet_1..pet_10) lub URL z ImageAssets   -->
+        <!-- ══════════════════════════════════════════════════════════ -->
+        <ImageView
+            android:id="@+id/ivPetPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/cd_pet_photo"
+            tools:src="@drawable/placeholder_pet" />
+
+        <!-- Gradient overlay (ciemnienie dołu dla czytelności tekstu) -->
+        <!-- Podmień bg_card_gradient na własny gradient lub URL z ImageAssets -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_card_gradient" />
+
+        <!-- ── Stempel LIKE (pojawia się przy swipe w prawo) ── -->
+        <TextView
+            android:id="@+id/tvStampLike"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|start"
+            android:layout_margin="28dp"
+            android:text="@string/stamp_like"
+            android:textSize="@dimen/stamp_text_size"
+            android:textStyle="bold"
+            android:textColor="@color/colorLike"
+            android:background="@drawable/bg_stamp_like"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="6dp"
+            android:rotation="-20"
+            android:alpha="0"
+            android:elevation="10dp" />
+
+        <!-- ── Stempel NOPE (pojawia się przy swipe w lewo) ── -->
+        <TextView
+            android:id="@+id/tvStampNope"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|end"
+            android:layout_margin="28dp"
+            android:text="@string/stamp_nope"
+            android:textSize="@dimen/stamp_text_size"
+            android:textStyle="bold"
+            android:textColor="@color/colorNope"
+            android:background="@drawable/bg_stamp_nope"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="6dp"
+            android:rotation="20"
+            android:alpha="0"
+            android:elevation="10dp" />
+
+        <!-- ── Panel informacyjny na dole karty ── -->
+        <LinearLayout
+            android:id="@+id/llCardInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Imię pupila + wiek -->
+            <TextView
+                android:id="@+id/tvPetName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/text_card_pet_name"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:shadowColor="#88000000"
+                android:shadowDx="1" android:shadowDy="1" android:shadowRadius="4"
+                tools:text="Reks, 4 l." />
+
+            <!-- Rasa pupila -->
+            <TextView
+                android:id="@+id/tvPetBreed"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/text_card_breed"
+                android:textColor="#EEFFFFFF"
+                android:layout_marginTop="2dp"
+                tools:text="Border Collie" />
+
+            <!-- Wiersz właściciela -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="10dp">
+
+                <!-- Ikona właściciela -->
+                <!-- ══════════════════════════════════════════════ -->
+                <!--  Podmień @drawable/ic_person na własną ikonę   -->
+                <!--  URL ikony: ImageAssets.NAV_ICON_PROFILE       -->
+                <!-- ══════════════════════════════════════════════ -->
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@drawable/ic_person"
+                    android:contentDescription=""
+                    app:tint="@android:color/white" />
+
+                <!-- Imię i wiek właściciela + miasto + odległość -->
+                <TextView
+                    android:id="@+id/tvOwnerInfo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/text_card_owner"
+                    android:textColor="#BBFFFFFF"
+                    android:layout_marginStart="5dp"
+                    tools:text="Karol, 28 · Kraków · 12 km" />
+
+            </LinearLayout>
+
+            <!-- ── Chipy zainteresowań (max 3 na karcie) ── -->
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupCardInterests"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                app:chipSpacingHorizontal="4dp"
+                app:chipSpacingVertical="0dp"
+                app:singleLine="true" />
+
+        </LinearLayout>
+
+    </FrameLayout>
+</androidx.cardview.widget.CardView>

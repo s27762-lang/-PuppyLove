@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!--  MOTYW GŁÓWNY – Puppy Love                          -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <style name="Theme.PuppyLove" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Kolory główne -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+
+        <!-- Tło i powierzchnie -->
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+
+        <!-- Tekst na kolorach głównych -->
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorOnBackground">@color/colorOnBackground</item>
+        <item name="colorOnSurface">@color/colorOnBackground</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Navigation bar -->
+        <item name="android:navigationBarColor">@color/colorBottomNavBackground</item>
+
+        <!-- Czcionka -->
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- ── Styl przycisków okrągłych (LIKE / NOPE) ── -->
+    <style name="Widget.PuppyLove.ActionButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">64dp</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="cornerRadius">32dp</item>
+        <item name="android:elevation">6dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:padding">0dp</item>
+    </style>
+
+    <style name="Widget.PuppyLove.ActionButton.Like">
+        <item name="android:backgroundTint">@color/colorLikeBackground</item>
+        <item name="strokeColor">@color/colorLike</item>
+        <item name="android:textColor">@color/colorLike</item>
+    </style>
+
+    <style name="Widget.PuppyLove.ActionButton.Nope">
+        <item name="android:backgroundTint">@color/colorNopeBackground</item>
+        <item name="strokeColor">@color/colorNope</item>
+        <item name="android:textColor">@color/colorNope</item>
+    </style>
+
+    <style name="Widget.PuppyLove.ActionButton.Rewind">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:backgroundTint">#FFF8E1</item>
+        <item name="strokeColor">@color/colorMatch</item>
+        <item name="android:textColor">@color/colorMatch</item>
+    </style>
+
+    <!-- ── Styl nagłówków sekcji w profilu ── -->
+ <style name="TextAppearance.PuppyLove.SectionHeader" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/colorTextSecondary</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- ── Styl chipa zainteresowania ── -->
+<style name="Widget.PuppyLove.InterestChip" parent="Widget.MaterialComponents.Chip.Action">
+    <item name="android:textColor">@color/colorInterestTagText</item>
+    <item name="chipBackgroundColor">@color/colorInterestTagBg</item>
+    <item name="chipStrokeColor">@color/colorPrimaryLight</item>
+    <item name="chipStrokeWidth">1dp</item>
+    <item name="android:textSize">13sp</item>
+    <item name="chipIconSize">18dp</item>
+    <item name="closeIconVisible">false</item>
+</style>
+
+</resources>

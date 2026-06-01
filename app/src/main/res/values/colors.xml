@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ══════════════════════════════════════════ -->
+    <!--  PALETA KOLORÓW – Puppy Love               -->
+    <!--  Styl: różowo-brzoskwiniowy, ciepły        -->
+    <!-- ══════════════════════════════════════════ -->
+
+    <!-- Główny kolor (róż) -->
+    <color name="colorPrimary">#D4567A</color>
+    <color name="colorPrimaryVariant">#B03D60</color>
+    <color name="colorPrimaryLight">#F4ACBC</color>
+    <color name="colorPrimaryUltraLight">#FDE8EF</color>
+
+    <!-- Drugorzędny kolor (brzoskwinia) -->
+    <color name="colorSecondary">#FF8A5B</color>
+    <color name="colorSecondaryVariant">#E06A3B</color>
+
+    <!-- Tła -->
+    <color name="colorBackground">#FFF2F5</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorCardBackground">#FFFFFF</color>
+
+    <!-- Tekst -->
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnBackground">#2B1A21</color>
+    <color name="colorTextSecondary">#9C7080</color>
+    <color name="colorTextHint">#C8A8B0</color>
+
+    <!-- Swipe: LIKE (zielony) / NOPE (czerwony) -->
+    <color name="colorLike">#3DBE6E</color>
+    <color name="colorLikeBackground">#E6F9EE</color>
+    <color name="colorNope">#F44336</color>
+    <color name="colorNopeBackground">#FEECEB</color>
+
+    <!-- Pasek dolnej nawigacji -->
+    <color name="colorBottomNavSelected">#D4567A</color>
+    <color name="colorBottomNavUnselected">#C4A0AC</color>
+    <color name="colorBottomNavBackground">#FFFFFF</color>
+
+    <!-- Cień karty -->
+    <color name="colorCardShadow">#22000000</color>
+
+    <!-- Tag zainteresowania -->
+    <color name="colorInterestTagBg">#FCE4EC</color>
+    <color name="colorInterestTagText">#C2185B</color>
+
+    <!-- Gradient tła karty (używane w bg_card_gradient.xml) -->
+    <color name="colorGradientStart">#00000000</color>
+    <color name="colorGradientEnd">#CC000000</color>
+
+    <!-- Separator -->
+    <color name="colorDivider">#F0DEE4</color>
+
+    <!-- Ikona match (złota gwiazdka) -->
+    <color name="colorMatch">#FFB300</color>
+</resources>

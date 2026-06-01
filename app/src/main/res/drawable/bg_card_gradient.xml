@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Gradient tła karty – przeźroczysty u góry, ciemny u dołu
+    Zapewnia czytelność tekstu na zdjęciu pupila
+    ══════════════════════════════════════════════════════════
+    Podmień na własny gradient lub użyj URL z ImageAssets
+    ══════════════════════════════════════════════════════════
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:startColor="@color/colorGradientStart"
+        android:endColor="@color/colorGradientEnd"
+        android:angle="270"
+        android:type="linear" />
+</shape>

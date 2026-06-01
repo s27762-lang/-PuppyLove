@@ -1,0 +1,6 @@
+com.puppylove.app.test.app-jetified-annotation-experimental-1.3.0-0 C:\Users\Ania\.gradle\caches\9.0-milestone-1\transforms\2f1e52a4cee2dbbf875ae0e95b5bb8f7\transformed\jetified-annotation-experimental-1.3.0\res
+com.puppylove.app.test.app-jetified-core-1.5.0-1 C:\Users\Ania\.gradle\caches\9.0-milestone-1\transforms\d467b3ba66c563f082c95968bcb61287\transformed\jetified-core-1.5.0\res
+com.puppylove.app.test.app-androidTest-2 D:\Pobrane\PuppyLove\app\build\generated\res\resValues\androidTest\debug
+com.puppylove.app.test.app-mergeDebugAndroidTestResources-3 D:\Pobrane\PuppyLove\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.puppylove.app.test.app-mergeDebugAndroidTestResources-4 D:\Pobrane\PuppyLove\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.puppylove.app.test.app-merged_res-5 D:\Pobrane\PuppyLove\app\build\intermediates\merged_res\debugAndroidTest

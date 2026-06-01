@@ -1,0 +1,162 @@
+[
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_pet_5.jpg.flat",
+        "source": "com.puppylove.app-main-51:/drawable/pet_5.jpg"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_ic_paw.xml.flat",
+        "source": "com.puppylove.app-main-51:/drawable/ic_paw.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/layout_fragment_discover.xml.flat",
+        "source": "com.puppylove.app-main-51:/layout/fragment_discover.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/anim_slide_in_up.xml.flat",
+        "source": "com.puppylove.app-main-51:/anim/slide_in_up.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/anim_fade_in.xml.flat",
+        "source": "com.puppylove.app-main-51:/anim/fade_in.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_bg_stamp_like.xml.flat",
+        "source": "com.puppylove.app-main-51:/drawable/bg_stamp_like.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_placeholder_pet.xml.flat",
+        "source": "com.puppylove.app-main-51:/drawable/placeholder_pet.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_bg_card_gradient.xml.flat",
+        "source": "com.puppylove.app-main-51:/drawable/bg_card_gradient.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_pet_3.jpg.flat",
+        "source": "com.puppylove.app-main-51:/drawable/pet_3.jpg"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_ic_edit.xml.flat",
+        "source": "com.puppylove.app-main-51:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_my_pet.jpg.flat",
+        "source": "com.puppylove.app-main-51:/drawable/my_pet.jpg"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_bg_circle_photo.xml.flat",
+        "source": "com.puppylove.app-main-51:/drawable/bg_circle_photo.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/color_nav_item_color.xml.flat",
+        "source": "com.puppylove.app-main-51:/color/nav_item_color.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_pet_9.JPG.flat",
+        "source": "com.puppylove.app-main-51:/drawable/pet_9.JPG"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_ic_person.xml.flat",
+        "source": "com.puppylove.app-main-51:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_pet_1.jpg.flat",
+        "source": "com.puppylove.app-main-51:/drawable/pet_1.jpg"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_ic_heart.xml.flat",
+        "source": "com.puppylove.app-main-51:/drawable/ic_heart.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_pet_8.jpg.flat",
+        "source": "com.puppylove.app-main-51:/drawable/pet_8.jpg"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/layout_item_swipe_card.xml.flat",
+        "source": "com.puppylove.app-main-51:/layout/item_swipe_card.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/layout_activity_main.xml.flat",
+        "source": "com.puppylove.app-main-51:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/layout_fragment_match_detail.xml.flat",
+        "source": "com.puppylove.app-main-51:/layout/fragment_match_detail.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_placeholder_user.xml.flat",
+        "source": "com.puppylove.app-main-51:/drawable/placeholder_user.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_pet_6.jpg.flat",
+        "source": "com.puppylove.app-main-51:/drawable/pet_6.jpg"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/anim_slide_out_down.xml.flat",
+        "source": "com.puppylove.app-main-51:/anim/slide_out_down.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/layout_fragment_matches.xml.flat",
+        "source": "com.puppylove.app-main-51:/layout/fragment_matches.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.puppylove.app-main-51:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_ic_location.xml.flat",
+        "source": "com.puppylove.app-main-51:/drawable/ic_location.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_pet_4.jpg.flat",
+        "source": "com.puppylove.app-main-51:/drawable/pet_4.jpg"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/navigation_nav_graph.xml.flat",
+        "source": "com.puppylove.app-main-51:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/anim_fade_out.xml.flat",
+        "source": "com.puppylove.app-main-51:/anim/fade_out.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_ow.jpg.flat",
+        "source": "com.puppylove.app-main-51:/drawable/ow.jpg"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_bg_stamp_nope.xml.flat",
+        "source": "com.puppylove.app-main-51:/drawable/bg_stamp_nope.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_pet_10.jpg.flat",
+        "source": "com.puppylove.app-main-51:/drawable/pet_10.jpg"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/layout_dialog_edit_profile.xml.flat",
+        "source": "com.puppylove.app-main-51:/layout/dialog_edit_profile.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_ic_app_logo.xml.flat",
+        "source": "com.puppylove.app-main-51:/drawable/ic_app_logo.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_owner_3.jpg.flat",
+        "source": "com.puppylove.app-main-51:/drawable/owner_3.jpg"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_pet_2.jpg.flat",
+        "source": "com.puppylove.app-main-51:/drawable/pet_2.jpg"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/layout_fragment_profile.xml.flat",
+        "source": "com.puppylove.app-main-51:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_my_photo.jpg.flat",
+        "source": "com.puppylove.app-main-51:/drawable/my_photo.jpg"
+    },
+    {
+        "merged": "com.puppylove.app-merged_res-49:/drawable_pet_7.jpg.flat",
+        "source": "com.puppylove.app-main-51:/drawable/pet_7.jpg"
+    }
+]

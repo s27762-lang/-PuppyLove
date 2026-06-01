@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Puppy Love</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_discover">Odkrywaj</string>
+    <string name="nav_matches">Dopasowania</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Discover Screen -->
+    <string name="discover_title">Puppy Love</string>
+    <string name="discover_empty_title">Nie ma więcej profili</string>
+    <string name="discover_empty_subtitle">Wróć później – czekają na Ciebie nowe pupile! 🐾</string>
+    <string name="btn_nope">✕</string>
+    <string name="btn_like">♥</string>
+    <string name="btn_rewind">↩</string>
+    <string name="stamp_like">LIKE</string>
+    <string name="stamp_nope">NOPE</string>
+    <string name="card_distance_km">km</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Mój profil</string>
+    <string name="section_pet">Mój pupil</string>
+    <string name="section_owner">O mnie</string>
+    <string name="section_interests">Zainteresowania</string>
+    <string name="section_preferences">Preferencje dopasowań</string>
+    <string name="label_age_years">lat</string>
+    <string name="label_pet_age_years">l.</string>
+    <string name="label_distance">km stąd</string>
+    <string name="pref_age_range">Wiek: %1$d–%2$d lat</string>
+    <string name="pref_gender">Płeć: %1$s</string>
+    <string name="pref_distance">Maks. odległość: %1$d km</string>
+    <string name="pref_species">Pupile: %1$s</string>
+    <string name="pref_species_any">Wszystkie gatunki</string>
+
+    <!-- Matches Screen -->
+    <string name="matches_title">Dopasowania</string>
+    <string name="matches_placeholder_title">Brak dopasowań</string>
+    <string name="matches_placeholder_subtitle">Swipuj pupile, żeby znaleźć połączenie! 💕</string>
+
+    <!-- Toast messages -->
+    <string name="toast_liked">Polubiono %1$s! 🐾❤️</string>
+    <string name="toast_noped">Pominięto %1$s</string>
+
+    <!-- Content descriptions (dostępność) -->
+    <string name="cd_pet_photo">Zdjęcie pupila</string>
+    <string name="cd_user_photo">Zdjęcie użytkownika</string>
+    <string name="cd_like_button">Polub</string>
+    <string name="cd_nope_button">Pomiń</string>
+    <string name="cd_rewind_button">Cofnij</string>
+</resources>

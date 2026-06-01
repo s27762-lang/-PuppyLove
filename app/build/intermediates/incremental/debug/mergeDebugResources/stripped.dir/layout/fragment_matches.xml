@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/colorBackground"
+    android:padding="32dp">
+
+    <!-- Emoji pupila -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🐾💕🐾"
+        android:textSize="56sp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Tytuł -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/matches_placeholder_title"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorOnBackground"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Podtytuł -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/matches_placeholder_subtitle"
+        android:textSize="15sp"
+        android:textColor="@color/colorTextSecondary"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp" />
+
+    <!-- Informacja o funkcji -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ta sekcja jest gotowa na dopasowania!\nFunkcja match pojawi się w kolejnej wersji."
+        android:textSize="13sp"
+        android:textColor="@color/colorTextHint"
+        android:gravity="center"
+        android:layout_marginTop="24dp"
+        android:lineSpacingExtra="3dp" />
+
+</LinearLayout>

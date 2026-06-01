@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorBackground">#FFF2F5</color>
+    <color name="colorBottomNavBackground">#FFFFFF</color>
+    <color name="colorBottomNavSelected">#D4567A</color>
+    <color name="colorBottomNavUnselected">#C4A0AC</color>
+    <color name="colorCardBackground">#FFFFFF</color>
+    <color name="colorCardShadow">#22000000</color>
+    <color name="colorDivider">#F0DEE4</color>
+    <color name="colorGradientEnd">#CC000000</color>
+    <color name="colorGradientStart">#00000000</color>
+    <color name="colorInterestTagBg">#FCE4EC</color>
+    <color name="colorInterestTagText">#C2185B</color>
+    <color name="colorLike">#3DBE6E</color>
+    <color name="colorLikeBackground">#E6F9EE</color>
+    <color name="colorMatch">#FFB300</color>
+    <color name="colorNope">#F44336</color>
+    <color name="colorNopeBackground">#FEECEB</color>
+    <color name="colorOnBackground">#2B1A21</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorPrimary">#D4567A</color>
+    <color name="colorPrimaryLight">#F4ACBC</color>
+    <color name="colorPrimaryUltraLight">#FDE8EF</color>
+    <color name="colorPrimaryVariant">#B03D60</color>
+    <color name="colorSecondary">#FF8A5B</color>
+    <color name="colorSecondaryVariant">#E06A3B</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorTextHint">#C8A8B0</color>
+    <color name="colorTextSecondary">#9C7080</color>
+    <dimen name="action_button_margin">20dp</dimen>
+    <dimen name="action_button_size">64dp</dimen>
+    <dimen name="action_button_small_size">48dp</dimen>
+    <dimen name="bottom_nav_height">60dp</dimen>
+    <dimen name="card_corner_radius">20dp</dimen>
+    <dimen name="card_elevation">8dp</dimen>
+    <dimen name="card_margin_horizontal">20dp</dimen>
+    <dimen name="card_margin_vertical">16dp</dimen>
+    <dimen name="interest_tag_text_size">13sp</dimen>
+    <dimen name="profile_padding_horizontal">20dp</dimen>
+    <dimen name="profile_pet_photo_height">320dp</dimen>
+    <dimen name="profile_photo_corner_radius">16dp</dimen>
+    <dimen name="profile_section_spacing">20dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="stamp_text_size">28sp</dimen>
+    <dimen name="text_card_breed">15sp</dimen>
+    <dimen name="text_card_owner">13sp</dimen>
+    <dimen name="text_card_pet_name">26sp</dimen>
+    <dimen name="text_section_header">11sp</dimen>
+    <string name="app_name">Puppy Love</string>
+    <string name="btn_like">♥</string>
+    <string name="btn_nope">✕</string>
+    <string name="btn_rewind">↩</string>
+    <string name="card_distance_km">km</string>
+    <string name="cd_like_button">Polub</string>
+    <string name="cd_nope_button">Pomiń</string>
+    <string name="cd_pet_photo">Zdjęcie pupila</string>
+    <string name="cd_rewind_button">Cofnij</string>
+    <string name="cd_user_photo">Zdjęcie użytkownika</string>
+    <string name="discover_empty_subtitle">Wróć później – czekają na Ciebie nowe pupile! 🐾</string>
+    <string name="discover_empty_title">Nie ma więcej profili</string>
+    <string name="discover_title">Puppy Love</string>
+    <string name="label_age_years">lat</string>
+    <string name="label_distance">km stąd</string>
+    <string name="label_pet_age_years">l.</string>
+    <string name="matches_placeholder_subtitle">Swipuj pupile, żeby znaleźć połączenie! 💕</string>
+    <string name="matches_placeholder_title">Brak dopasowań</string>
+    <string name="matches_title">Dopasowania</string>
+    <string name="nav_discover">Odkrywaj</string>
+    <string name="nav_matches">Dopasowania</string>
+    <string name="nav_profile">Profil</string>
+    <string name="pref_age_range">Wiek: %1$d–%2$d lat</string>
+    <string name="pref_distance">Maks. odległość: %1$d km</string>
+    <string name="pref_gender">Płeć: %1$s</string>
+    <string name="pref_species">Pupile: %1$s</string>
+    <string name="pref_species_any">Wszystkie gatunki</string>
+    <string name="profile_title">Mój profil</string>
+    <string name="section_interests">Zainteresowania</string>
+    <string name="section_owner">O mnie</string>
+    <string name="section_pet">Mój pupil</string>
+    <string name="section_preferences">Preferencje dopasowań</string>
+    <string name="stamp_like">LIKE</string>
+    <string name="stamp_nope">NOPE</string>
+    <string name="toast_liked">Polubiono %1$s! 🐾❤️</string>
+    <string name="toast_noped">Pominięto %1$s</string>
+    <style name="TextAppearance.PuppyLove.SectionHeader" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/colorTextSecondary</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+    <style name="Theme.PuppyLove" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+
+        
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+
+        
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorOnBackground">@color/colorOnBackground</item>
+        <item name="colorOnSurface">@color/colorOnBackground</item>
+
+        
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        
+        <item name="android:navigationBarColor">@color/colorBottomNavBackground</item>
+
+        
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Widget.PuppyLove.ActionButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">64dp</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="cornerRadius">32dp</item>
+        <item name="android:elevation">6dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:padding">0dp</item>
+    </style>
+    <style name="Widget.PuppyLove.ActionButton.Like">
+        <item name="android:backgroundTint">@color/colorLikeBackground</item>
+        <item name="strokeColor">@color/colorLike</item>
+        <item name="android:textColor">@color/colorLike</item>
+    </style>
+    <style name="Widget.PuppyLove.ActionButton.Nope">
+        <item name="android:backgroundTint">@color/colorNopeBackground</item>
+        <item name="strokeColor">@color/colorNope</item>
+        <item name="android:textColor">@color/colorNope</item>
+    </style>
+    <style name="Widget.PuppyLove.ActionButton.Rewind">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:backgroundTint">#FFF8E1</item>
+        <item name="strokeColor">@color/colorMatch</item>
+        <item name="android:textColor">@color/colorMatch</item>
+    </style>
+    <style name="Widget.PuppyLove.InterestChip" parent="Widget.MaterialComponents.Chip.Action">
+    <item name="android:textColor">@color/colorInterestTagText</item>
+    <item name="chipBackgroundColor">@color/colorInterestTagBg</item>
+    <item name="chipStrokeColor">@color/colorPrimaryLight</item>
+    <item name="chipStrokeWidth">1dp</item>
+    <item name="android:textSize">13sp</item>
+    <item name="chipIconSize">18dp</item>
+    <item name="closeIconVisible">false</item>
+</style>
+</resources>
